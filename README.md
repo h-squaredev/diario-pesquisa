@@ -18,3 +18,6 @@ no Curso de Git e GitHub
 - conclusoes.txt: conclusoes parciais
 - hipoteses.txt: hipoteses levantadas
 - .gitignore: arquivos que o Git deve ignorar
+
+##Contribuicao
+Sugestoes sao bem-vindas por meio de Pull Request.
